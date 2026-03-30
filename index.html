@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Indian Man — Money. Law. Rights.</title>
+<meta name="description" content="Real stories about Indian men and money, law, and rights. By @san_x_m.">
+<meta property="og:title" content="The Indian Man">
+<meta property="og:description" content="Money. Law. Rights. What every Indian man needs to know.">
+<meta property="og:url" content="https://www.sann.in">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@san_x_m">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:wght@300;400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--black:#0a0a0a;
+--off-black:#111111;
+--surface:#161616;
+--surface2:#1e1e1e;
+--border:#2a2a2a;
+--border2:#333;
+--gold:#c9a84c;
+--gold2:#e8c96a;
+--red:#c0392b;
+--text:#e8e6e0;
+--text2:#9e9b94;
+--text3:#6b6864;
+--white:#f5f3ee;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+background:var(--black);
+color:var(--text);
+font-family:'Source Serif 4',Georgia,serif;
+font-size:18px;
+line-height:1.7;
+-webkit-font-smoothing:antialiased;
+}
+
+/* ── SCROLLBAR ─────────────────────────── */
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:var(--black);}
+::-webkit-scrollbar-thumb{background:var(--border2);}
+
+/* ── TOP BAR ───────────────────────────── */
+.topbar{
+background:var(--gold);
+color:var(--black);
+text-align:center;
+padding:10px 20px;
+font-family:'DM Mono',monospace;
+font-size:12px;
+font-weight:500;
+letter-spacing:0.08em;
+text-transform:uppercase;
+}
+.topbar a{color:var(--black);font-weight:500;text-decoration:underline;}
+
+/* ── NAV ────────────────────────────────── */
+nav{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(10,10,10,0.97);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border);
+padding:0 40px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:64px;
+}
+.nav-logo{
+font-family:'Playfair Display',serif;
+font-size:22px;
+font-weight:900;
+color:var(--white);
+text-decoration:none;
+letter-spacing:-0.02em;
+}
+.nav-logo span{color:var(--gold);}
+.nav-links{
+display:flex;
+gap:32px;
+list-style:none;
+align-items:center;
+}
+.nav-links a{
+color:var(--text2);
+text-decoration:none;
+font-family:'DM Mono',monospace;
+font-size:12px;
+letter-spacing:0.08em;
+text-transform:uppercase;
+transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--gold);}
+.nav-cta{
+background:var(--gold);
+color:var(--black) !important;
+padding:8px 20px;
+border-radius:2px;
+font-weight:500 !important;
+transition:background 0.2s !important;
+}
+.nav-cta:hover{background:var(--gold2) !important;color:var(--black) !important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--text);}
+
+/* ── HERO ───────────────────────────────── */
+.hero{
+min-height:92vh;
+display:grid;
+grid-template-columns:1fr 1fr;
+position:relative;
+overflow:hidden;
+}
+.hero-left{
+padding:100px 60px 80px 80px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+position:relative;
+z-index:2;
+}
+.hero-eyebrow{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.18em;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:24px;
+display:flex;
+align-items:center;
+gap:12px;
+}
+.hero-eyebrow::before{content:'';display:block;width:32px;height:1px;background:var(--gold);}
+.hero-title{
+font-family:'Playfair Display',serif;
+font-size:clamp(56px,6vw,88px);
+font-weight:900;
+line-height:1.0;
+letter-spacing:-0.03em;
+color:var(--white);
+margin-bottom:28px;
+}
+.hero-title em{
+font-style:normal;
+color:var(--gold);
+display:block;
+}
+.hero-desc{
+font-size:18px;
+color:var(--text2);
+max-width:440px;
+margin-bottom:48px;
+font-weight:300;
+line-height:1.8;
+}
+.hero-actions{
+display:flex;
+gap:16px;
+flex-wrap:wrap;
+}
+.btn-primary{
+background:var(--gold);
+color:var(--black);
+padding:14px 32px;
+border-radius:2px;
+font-family:'DM Mono',monospace;
+font-size:12px;
+letter-spacing:0.1em;
+text-transform:uppercase;
+text-decoration:none;
+font-weight:500;
+transition:background 0.2s,transform 0.1s;
+border:none;
+cursor:pointer;
+display:inline-block;
+}
+.btn-primary:hover{background:var(--gold2);transform:translateY(-1px);}
+.btn-secondary{
+background:transparent;
+color:var(--text);
+padding:14px 32px;
+border-radius:2px;
+font-family:'DM Mono',monospace;
+font-size:12px;
+letter-spacing:0.1em;
+text-transform:uppercase;
+text-decoration:none;
+font-weight:500;
+border:1px solid var(--border2);
+transition:border-color 0.2s,color 0.2s,transform 0.1s;
+display:inline-block;
+}
+.btn-secondary:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px);}
+.hero-stats{
+display:flex;
+gap:40px;
+margin-top:64px;
+padding-top:40px;
+border-top:1px solid var(--border);
+}
+.stat-num{
+font-family:'Playfair Display',serif;
+font-size:32px;
+font-weight:700;
+color:var(--white);
+}
+.stat-label{
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.12em;
+text-transform:uppercase;
+color:var(--text3);
+margin-top:2px;
+}
+.hero-right{
+position:relative;
+overflow:hidden;
+background:var(--surface);
+display:flex;
+align-items:center;
+justify-content:center;
+}
+.hero-right::before{
+content:'';
+position:absolute;
+inset:0;
+background:
+repeating-linear-gradient(0deg,transparent,transparent 60px,rgba(201,168,76,0.04) 60px,rgba(201,168,76,0.04) 61px),
+repeating-linear-gradient(90deg,transparent,transparent 60px,rgba(201,168,76,0.04) 60px,rgba(201,168,76,0.04) 61px);
+}
+.hero-right::after{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(135deg,rgba(201,168,76,0.06) 0%,transparent 60%);
+}
+.hero-featured-card{
+position:relative;
+z-index:2;
+width:360px;
+background:var(--off-black);
+border:1px solid var(--border2);
+padding:36px;
+margin:40px;
+}
+.hero-featured-card::before{
+content:'FEATURED';
+display:block;
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.18em;
+color:var(--gold);
+margin-bottom:20px;
+}
+.hero-featured-card h3{
+font-family:'Playfair Display',serif;
+font-size:24px;
+font-weight:700;
+line-height:1.25;
+color:var(--white);
+margin-bottom:16px;
+}
+.hero-featured-card p{
+font-size:14px;
+color:var(--text2);
+line-height:1.7;
+margin-bottom:24px;
+font-weight:300;
+}
+.card-tag{
+display:inline-block;
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.12em;
+text-transform:uppercase;
+padding:4px 10px;
+border:1px solid var(--border2);
+color:var(--text3);
+border-radius:1px;
+}
+.card-tag.law{border-color:rgba(192,57,43,0.5);color:var(--red);}
+.card-tag.finance{border-color:rgba(201,168,76,0.4);color:var(--gold);}
+.card-tag.rights{border-color:rgba(100,160,100,0.4);color:#6db56d;}
+.card-meta{
+font-family:'DM Mono',monospace;
+font-size:10px;
+color:var(--text3);
+letter-spacing:0.06em;
+margin-top:16px;
+}
+.hero-vertical-text{
+position:absolute;
+right:0;
+top:50%;
+transform:translateY(-50%) rotate(90deg);
+transform-origin:center center;
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.2em;
+color:var(--text3);
+white-space:nowrap;
+z-index:3;
+padding:10px;
+}
+
+/* ── SECTION HEADERS ─────────────────────── */
+.section-header{
+display:flex;
+align-items:baseline;
+justify-content:space-between;
+margin-bottom:40px;
+padding-bottom:16px;
+border-bottom:1px solid var(--border);
+}
+.section-title{
+font-family:'Playfair Display',serif;
+font-size:32px;
+font-weight:700;
+color:var(--white);
+}
+.section-link{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.1em;
+text-transform:uppercase;
+color:var(--gold);
+text-decoration:none;
+}
+.section-link:hover{color:var(--gold2);}
+
+/* ── TICKER ──────────────────────────────── */
+.ticker{
+background:var(--surface);
+border-top:1px solid var(--border);
+border-bottom:1px solid var(--border);
+padding:14px 0;
+overflow:hidden;
+position:relative;
+}
+.ticker::before,.ticker::after{
+content:'';
+position:absolute;
+top:0;bottom:0;width:80px;z-index:2;
+}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--surface),transparent);}
+.ticker::after{right:0;background:linear-gradient(-90deg,var(--surface),transparent);}
+.ticker-inner{
+display:flex;
+gap:60px;
+animation:ticker 30s linear infinite;
+white-space:nowrap;
+}
+.ticker-item{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.08em;
+text-transform:uppercase;
+color:var(--text2);
+display:flex;
+align-items:center;
+gap:12px;
+}
+.ticker-item::before{content:'//';color:var(--gold);font-size:10px;}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── CONTENT SECTIONS ───────────────────── */
+section{
+padding:80px 80px;
+}
+section:nth-child(even){
+background:var(--surface);
+}
+.container{max-width:1280px;margin:0 auto;}
+
+/* ── ARTICLES GRID ──────────────────────── */
+.articles-grid{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:32px;
+}
+.article-main{
+background:var(--off-black);
+border:1px solid var(--border);
+overflow:hidden;
+transition:border-color 0.2s;
+cursor:pointer;
+}
+.article-main:hover{border-color:var(--gold);}
+.article-main-img{
+width:100%;
+height:300px;
+background:var(--surface2);
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+overflow:hidden;
+}
+.article-main-img-placeholder{
+font-family:'Playfair Display',serif;
+font-size:80px;
+font-weight:900;
+color:var(--border2);
+letter-spacing:-0.05em;
+}
+.article-main-body{padding:36px;}
+.article-main-body .card-tag{margin-bottom:20px;}
+.article-main-body h2{
+font-family:'Playfair Display',serif;
+font-size:28px;
+font-weight:700;
+line-height:1.25;
+color:var(--white);
+margin-bottom:16px;
+}
+.article-main-body p{
+font-size:15px;
+color:var(--text2);
+line-height:1.75;
+font-weight:300;
+}
+.article-side{
+display:flex;
+flex-direction:column;
+gap:1px;
+background:var(--border);
+}
+.article-side-item{
+background:var(--off-black);
+padding:28px;
+cursor:pointer;
+transition:background 0.2s;
+flex:1;
+}
+.article-side-item:hover{background:var(--surface2);}
+.article-side-item .card-tag{margin-bottom:14px;}
+.article-side-item h3{
+font-family:'Playfair Display',serif;
+font-size:18px;
+font-weight:700;
+line-height:1.3;
+color:var(--white);
+margin-bottom:10px;
+}
+.article-side-item p{
+font-size:13px;
+color:var(--text2);
+line-height:1.65;
+font-weight:300;
+}
+.article-side-item .card-meta{margin-top:14px;}
+
+/* ── TWEETS SECTION ─────────────────────── */
+.tweets-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:24px;
+}
+.tweet-card{
+background:var(--off-black);
+border:1px solid var(--border);
+padding:28px;
+position:relative;
+transition:border-color 0.2s,transform 0.2s;
+cursor:pointer;
+}
+.tweet-card:hover{border-color:var(--gold);transform:translateY(-2px);}
+.tweet-card::before{
+content:'"';
+position:absolute;
+top:16px;right:20px;
+font-family:'Playfair Display',serif;
+font-size:48px;
+color:var(--border2);
+line-height:1;
+}
+.tweet-handle{
+font-family:'DM Mono',monospace;
+font-size:11px;
+color:var(--gold);
+letter-spacing:0.06em;
+margin-bottom:14px;
+display:flex;
+align-items:center;
+gap:8px;
+}
+.tweet-handle::before{
+content:'X';
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:20px;height:20px;
+background:var(--white);
+color:var(--black);
+font-size:10px;
+font-weight:700;
+border-radius:50%;
+}
+.tweet-text{
+font-size:15px;
+color:var(--text);
+line-height:1.7;
+font-weight:300;
+margin-bottom:20px;
+}
+.tweet-stats{
+display:flex;
+gap:20px;
+}
+.tweet-stat{
+font-family:'DM Mono',monospace;
+font-size:11px;
+color:var(--text3);
+letter-spacing:0.05em;
+}
+.tweet-stat span{color:var(--text2);font-weight:500;}
+
+/* ── NEWSLETTER ─────────────────────────── */
+.newsletter-section{
+background:var(--off-black);
+border-top:1px solid var(--border);
+border-bottom:1px solid var(--border);
+}
+.newsletter-inner{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:80px;
+align-items:center;
+}
+.newsletter-text .eyebrow{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.15em;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:20px;
+}
+.newsletter-text h2{
+font-family:'Playfair Display',serif;
+font-size:44px;
+font-weight:700;
+line-height:1.1;
+color:var(--white);
+margin-bottom:20px;
+}
+.newsletter-text p{
+font-size:16px;
+color:var(--text2);
+line-height:1.8;
+font-weight:300;
+}
+.newsletter-bullets{
+list-style:none;
+margin-top:24px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+.newsletter-bullets li{
+font-family:'DM Mono',monospace;
+font-size:12px;
+color:var(--text2);
+letter-spacing:0.04em;
+display:flex;
+align-items:center;
+gap:10px;
+}
+.newsletter-bullets li::before{content:'--';color:var(--gold);}
+.newsletter-form{
+background:var(--surface);
+border:1px solid var(--border2);
+padding:48px;
+}
+.newsletter-form h3{
+font-family:'Playfair Display',serif;
+font-size:22px;
+font-weight:700;
+color:var(--white);
+margin-bottom:8px;
+}
+.newsletter-form .sub-text{
+font-size:13px;
+color:var(--text3);
+margin-bottom:32px;
+font-weight:300;
+}
+.form-group{margin-bottom:16px;}
+.form-group label{
+display:block;
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.12em;
+text-transform:uppercase;
+color:var(--text3);
+margin-bottom:8px;
+}
+.form-group input{
+width:100%;
+background:var(--off-black);
+border:1px solid var(--border2);
+color:var(--text);
+padding:12px 16px;
+font-family:'Source Serif 4',serif;
+font-size:15px;
+outline:none;
+border-radius:1px;
+transition:border-color 0.2s;
+}
+.form-group input:focus{border-color:var(--gold);}
+.form-group input::placeholder{color:var(--text3);}
+.form-note{
+font-size:12px;
+color:var(--text3);
+margin-top:12px;
+font-family:'DM Mono',monospace;
+letter-spacing:0.04em;
+}
+
+/* ── MEMBERSHIP ─────────────────────────── */
+.plans-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:24px;
+margin-top:48px;
+}
+.plan-card{
+border:1px solid var(--border);
+padding:40px 32px;
+position:relative;
+transition:border-color 0.2s;
+}
+.plan-card:hover{border-color:var(--border2);}
+.plan-card.featured{
+border-color:var(--gold);
+background:var(--off-black);
+}
+.plan-card.featured::before{
+content:'MOST POPULAR';
+position:absolute;
+top:-1px;left:50%;
+transform:translateX(-50%);
+background:var(--gold);
+color:var(--black);
+font-family:'DM Mono',monospace;
+font-size:9px;
+letter-spacing:0.14em;
+padding:4px 14px;
+}
+.plan-name{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.14em;
+text-transform:uppercase;
+color:var(--text3);
+margin-bottom:12px;
+}
+.plan-price{
+font-family:'Playfair Display',serif;
+font-size:44px;
+font-weight:700;
+color:var(--white);
+margin-bottom:4px;
+line-height:1;
+}
+.plan-price sup{font-size:20px;vertical-align:top;margin-top:8px;color:var(--gold);}
+.plan-period{
+font-family:'DM Mono',monospace;
+font-size:11px;
+color:var(--text3);
+margin-bottom:32px;
+}
+.plan-features{
+list-style:none;
+margin-bottom:36px;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+.plan-features li{
+font-size:14px;
+color:var(--text2);
+font-weight:300;
+display:flex;
+align-items:flex-start;
+gap:10px;
+line-height:1.5;
+}
+.plan-features li::before{
+content:'';
+display:block;
+width:14px;height:14px;
+border:1px solid var(--gold);
+border-radius:50%;
+flex-shrink:0;
+margin-top:2px;
+background:center/8px no-repeat;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.5 5l2.5 2.5 4.5-5' stroke='%23c9a84c' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.plan-features li.dim::before{border-color:var(--border2);background-image:none;}
+.plan-features li.dim{color:var(--text3);}
+
+/* ── PHOTOS / MEDIA ─────────────────────── */
+.photos-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+grid-template-rows:repeat(2,200px);
+gap:8px;
+}
+.photo-cell{
+background:var(--surface2);
+overflow:hidden;
+position:relative;
+cursor:pointer;
+}
+.photo-cell:first-child{
+grid-column:span 2;
+grid-row:span 2;
+}
+.photo-cell:hover .photo-overlay{opacity:1;}
+.photo-placeholder{
+width:100%;height:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:'Playfair Display',serif;
+font-size:40px;
+color:var(--border2);
+background:var(--surface2);
+}
+.photo-overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.7);
+display:flex;
+align-items:flex-end;
+padding:20px;
+opacity:0;
+transition:opacity 0.2s;
+}
+.photo-overlay-text{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.08em;
+color:var(--gold);
+text-transform:uppercase;
+}
+
+/* ── CATEGORIES ─────────────────────────── */
+.categories{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:1px;
+background:var(--border);
+margin-top:48px;
+}
+.category-item{
+background:var(--off-black);
+padding:48px 36px;
+text-align:center;
+cursor:pointer;
+transition:background 0.2s;
+}
+.category-item:hover{background:var(--surface2);}
+.category-icon{
+font-size:36px;
+margin-bottom:16px;
+display:block;
+}
+.category-item h3{
+font-family:'Playfair Display',serif;
+font-size:22px;
+font-weight:700;
+color:var(--white);
+margin-bottom:10px;
+}
+.category-item p{
+font-size:13px;
+color:var(--text3);
+line-height:1.7;
+font-weight:300;
+}
+.category-count{
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.12em;
+color:var(--gold);
+margin-top:14px;
+}
+
+/* ── ABOUT STRIP ────────────────────────── */
+.about-strip{
+display:grid;
+grid-template-columns:1fr 2fr;
+gap:80px;
+align-items:center;
+}
+.about-avatar{
+width:200px;
+height:200px;
+border-radius:2px;
+background:var(--surface2);
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:'Playfair Display',serif;
+font-size:64px;
+font-weight:900;
+color:var(--border2);
+border:1px solid var(--border2);
+position:relative;
+}
+.about-avatar::after{
+content:'';
+position:absolute;
+bottom:-8px;right:-8px;
+width:100%;height:100%;
+border:1px solid var(--gold);
+border-radius:2px;
+z-index:-1;
+}
+.about-text .eyebrow{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.15em;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:20px;
+}
+.about-text h2{
+font-family:'Playfair Display',serif;
+font-size:38px;
+font-weight:700;
+color:var(--white);
+margin-bottom:20px;
+line-height:1.15;
+}
+.about-text p{
+font-size:16px;
+color:var(--text2);
+line-height:1.85;
+font-weight:300;
+max-width:600px;
+}
+.about-text p + p{margin-top:16px;}
+.social-links{
+display:flex;
+gap:16px;
+margin-top:32px;
+}
+.social-link{
+font-family:'DM Mono',monospace;
+font-size:11px;
+letter-spacing:0.1em;
+text-transform:uppercase;
+color:var(--text2);
+text-decoration:none;
+padding:10px 20px;
+border:1px solid var(--border2);
+transition:all 0.2s;
+}
+.social-link:hover{border-color:var(--gold);color:var(--gold);}
+
+/* ── SPONSORS ───────────────────────────── */
+.sponsors-section{
+background:var(--off-black);
+border-top:1px solid var(--border);
+border-bottom:1px solid var(--border);
+text-align:center;
+}
+.sponsors-eyebrow{
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.2em;
+text-transform:uppercase;
+color:var(--text3);
+margin-bottom:40px;
+}
+.sponsor-slots{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:1px;
+background:var(--border);
+}
+.sponsor-slot{
+background:var(--off-black);
+padding:40px 24px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+gap:10px;
+cursor:pointer;
+transition:background 0.2s;
+}
+.sponsor-slot:hover{background:var(--surface2);}
+.sponsor-slot-label{
+font-family:'DM Mono',monospace;
+font-size:9px;
+letter-spacing:0.2em;
+text-transform:uppercase;
+color:var(--border2);
+}
+.sponsor-slot-name{
+font-family:'Playfair Display',serif;
+font-size:18px;
+color:var(--text3);
+font-weight:700;
+}
+
+/* ── FOOTER ──────────────────────────────── */
+footer{
+background:var(--off-black);
+border-top:1px solid var(--border);
+padding:80px;
+}
+.footer-top{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:60px;
+margin-bottom:60px;
+}
+.footer-brand{
+font-family:'Playfair Display',serif;
+font-size:28px;
+font-weight:900;
+color:var(--white);
+margin-bottom:16px;
+}
+.footer-brand span{color:var(--gold);}
+.footer-tagline{
+font-size:14px;
+color:var(--text3);
+font-weight:300;
+line-height:1.7;
+max-width:280px;
+margin-bottom:24px;
+}
+.footer-col h4{
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.14em;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:20px;
+}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col ul a{
+font-size:14px;
+color:var(--text3);
+text-decoration:none;
+font-weight:300;
+transition:color 0.2s;
+}
+.footer-col ul a:hover{color:var(--text);}
+.footer-bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding-top:32px;
+border-top:1px solid var(--border);
+}
+.footer-legal{
+font-family:'DM Mono',monospace;
+font-size:10px;
+color:var(--text3);
+letter-spacing:0.06em;
+}
+.footer-x-handle{
+font-family:'DM Mono',monospace;
+font-size:11px;
+color:var(--gold);
+letter-spacing:0.08em;
+text-decoration:none;
+}
+
+/* ── SEPARATOR ─────────────────────────── */
+.separator{
+display:flex;
+align-items:center;
+gap:20px;
+margin:60px 0;
+}
+.separator::before,.separator::after{content:'';flex:1;height:1px;background:var(--border);}
+.separator-text{
+font-family:'DM Mono',monospace;
+font-size:10px;
+letter-spacing:0.16em;
+text-transform:uppercase;
+color:var(--text3);
+white-space:nowrap;
+}
+
+/* ── RESPONSIVE ─────────────────────────── */
+@media(max-width:1024px){
+.hero{grid-template-columns:1fr;}
+.hero-right{display:none;}
+.hero-left{padding:80px 40px;}
+.articles-grid{grid-template-columns:1fr;}
+.tweets-grid{grid-template-columns:1fr 1fr;}
+.plans-grid{grid-template-columns:1fr;}
+.photos-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;}
+.photos-grid .photo-cell:first-child{grid-column:span 2;grid-row:span 1;}
+.newsletter-inner{grid-template-columns:1fr;}
+.about-strip{grid-template-columns:1fr;}
+.sponsor-slots{grid-template-columns:1fr 1fr;}
+.footer-top{grid-template-columns:1fr 1fr;}
+section{padding:60px 40px;}
+footer{padding:60px 40px;}
+nav{padding:0 24px;}
+}
+@media(max-width:640px){
+.tweets-grid{grid-template-columns:1fr;}
+.categories{grid-template-columns:1fr;}
+.sponsor-slots{grid-template-columns:1fr;}
+.footer-top{grid-template-columns:1fr;}
+.hero-stats{flex-wrap:wrap;gap:24px;}
+.nav-links{display:none;}
+.hamburger{display:flex;}
+section{padding:48px 24px;}
+footer{padding:48px 24px;}
+nav{padding:0 20px;}
+.newsletter-form{padding:32px 24px;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  Newsletter is live. Get 3 must-reads every week — <a href="#newsletter">Join free</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">The <span>Indian</span> Man</a>
+  <ul class="nav-links">
+    <li><a href="#articles">Articles</a></li>
+    <li><a href="#tweets">Posts</a></li>
+    <li><a href="#media">Media</a></li>
+    <li><a href="#membership">Membership</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#newsletter" class="nav-cta">Subscribe</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="padding:0;">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Money. Law. Rights.</div>
+    <h1 class="hero-title">
+      What every<br>Indian man<br><em>needs to know.</em>
+    </h1>
+    <p class="hero-desc">
+      Real stories. Real names. Real cases. Covering the laws, finances, and rights that affect Indian men — with zero sugar-coating.
+    </p>
+    <div class="hero-actions">
+      <a href="#newsletter" class="btn-primary">Join the newsletter</a>
+      <a href="https://x.com/san_x_m" target="_blank" class="btn-secondary">Follow on X</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">10.7K+</div>
+        <div class="stat-label">X Followers</div>
+      </div>
+      <div>
+        <div class="stat-num">12M</div>
+        <div class="stat-label">Impressions / mo</div>
+      </div>
+      <div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Verified facts</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-featured-card">
+      <span class="card-tag law">Law</span>
+      <h3>How India's 498A is being misused — and what courts are finally saying</h3>
+      <p>Section 84 of BNS, wrongful arrests, and the Karnataka HC judgement that changed things for men fighting false cases.</p>
+      <a href="#articles" class="btn-primary" style="font-size:11px;padding:10px 20px;">Read Full Story</a>
+      <div class="card-meta">6 min read &nbsp;·&nbsp; March 2025</div>
+    </div>
+    <div class="hero-vertical-text">@san_x_m &nbsp;&nbsp; Bengaluru, India</div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner" id="ticker">
+    <div class="ticker-item">498A rights you don't know</div>
+    <div class="ticker-item">EPF pension decoded</div>
+    <div class="ticker-item">Dowry FIR — your rights</div>
+    <div class="ticker-item">Karnataka HC ruling 2025</div>
+    <div class="ticker-item">New Tax Act — April 2025</div>
+    <div class="ticker-item">Vishnu Tiwari acquitted</div>
+    <div class="ticker-item">Men's suicide stats — NCRB</div>
+    <div class="ticker-item">Live-in rights — HC order</div>
+    <div class="ticker-item">498A rights you don't know</div>
+    <div class="ticker-item">EPF pension decoded</div>
+    <div class="ticker-item">Dowry FIR — your rights</div>
+    <div class="ticker-item">Karnataka HC ruling 2025</div>
+    <div class="ticker-item">New Tax Act — April 2025</div>
+    <div class="ticker-item">Vishnu Tiwari acquitted</div>
+    <div class="ticker-item">Men's suicide stats — NCRB</div>
+    <div class="ticker-item">Live-in rights — HC order</div>
+  </div>
+</div>
+
+<!-- ARTICLES -->
+<section id="articles">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Latest Articles</h2>
+      <a href="#" class="section-link">View all &rarr;</a>
+    </div>
+    <div class="articles-grid">
+      <div class="article-main" onclick="alert('Full article page coming soon')">
+        <div class="article-main-img">
+          <div class="article-main-img-placeholder">IPC</div>
+        </div>
+        <div class="article-main-body">
+          <span class="card-tag law">Law</span>
+          <h2>The Sathankulam case: How two men died in custody and what it means for police accountability</h2>
+          <p>A father and son. A 48-hour remand. A story that shook Tamil Nadu and forced a national conversation on custodial violence. Here is everything the mainstream media missed.</p>
+          <div style="margin-top:24px;display:flex;gap:12px;">
+            <a href="#" class="btn-secondary" style="font-size:11px;padding:8px 16px;">Read Article</a>
+          </div>
+          <div class="card-meta" style="margin-top:20px;">8 min read &nbsp;·&nbsp; Bengaluru &nbsp;·&nbsp; March 2025</div>
+        </div>
+      </div>
+      <div class="article-side">
+        <div class="article-side-item" onclick="alert('Article coming soon')">
+          <span class="card-tag finance">Finance</span>
+          <h3>New Tax Act from April 1 — what changes for your salary</h3>
+          <p>The old vs new regime simplified for salaried men in India. Numbers, slabs, and what you actually save.</p>
+          <div class="card-meta">5 min read &nbsp;·&nbsp; Finance</div>
+        </div>
+        <div class="article-side-item" onclick="alert('Article coming soon')">
+          <span class="card-tag rights">Rights</span>
+          <h3>72.5% of suicide victims in India are men — why nobody talks about this</h3>
+          <p>NCRB data every Indian man should know. The mental health crisis hiding in plain sight.</p>
+          <div class="card-meta">4 min read &nbsp;·&nbsp; Rights</div>
+        </div>
+        <div class="article-side-item" onclick="alert('Article coming soon')">
+          <span class="card-tag law">Law</span>
+          <h3>Vishnu Tiwari: 20 years in jail for a crime he didn't commit</h3>
+          <p>Acquitted in 2022. Lost two decades. The story of wrongful conviction and the system that failed him.</p>
+          <div class="card-meta">6 min read &nbsp;·&nbsp; Law</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="separator"><span class="separator-text">Browse by topic</span></div>
+
+    <div class="categories">
+      <div class="category-item" onclick="location.href='#articles'">
+        <span class="category-icon">⚖️</span>
+        <h3>Law & Courts</h3>
+        <p>IPC, BNS, HC judgements, wrongful arrests, custody battles, and your legal rights as an Indian man.</p>
+        <div class="category-count">24 articles</div>
+      </div>
+      <div class="category-item" onclick="location.href='#articles'">
+        <span class="category-icon">₹</span>
+        <h3>Finance</h3>
+        <p>Tax law, EPF, salary structures, investment basics, and financial red flags — explained plainly.</p>
+        <div class="category-count">18 articles</div>
+      </div>
+      <div class="category-item" onclick="location.href='#articles'">
+        <span class="category-icon">✊</span>
+        <h3>Rights</h3>
+        <p>Men's rights, false case defence, mental health data, and the institutions that should protect you.</p>
+        <div class="category-count">31 articles</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TWEETS -->
+<section id="tweets">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Posts from X</h2>
+      <a href="https://x.com/san_x_m" target="_blank" class="section-link">Follow @san_x_m &rarr;</a>
+    </div>
+    <div class="tweets-grid">
+      <div class="tweet-card" onclick="window.open('https://x.com/san_x_m','_blank')">
+        <div class="tweet-handle">@san_x_m</div>
+        <div class="tweet-text">
+          Jayaraj and Bennix were in police custody for 2 days. They came out in body bags.<br><br>The FIR said they "died of illness." The truth took months to come out. This is what happened.
+        </div>
+        <div class="tweet-stats">
+          <div class="tweet-stat"><span>4.2M</span> views</div>
+          <div class="tweet-stat"><span>12K</span> likes</div>
+        </div>
+      </div>
+      <div class="tweet-card" onclick="window.open('https://x.com/san_x_m','_blank')">
+        <div class="tweet-handle">@san_x_m</div>
+        <div class="tweet-text">
+          72.5% of suicide victims in India are men.<br><br>Nobody talks about this because nobody is supposed to.
+        </div>
+        <div class="tweet-stats">
+          <div class="tweet-stat"><span>2.8M</span> views</div>
+          <div class="tweet-stat"><span>9.1K</span> likes</div>
+        </div>
+      </div>
+      <div class="tweet-card" onclick="window.open('https://x.com/san_x_m','_blank')">
+        <div class="tweet-handle">@san_x_m</div>
+        <div class="tweet-text">
+          Atul Subhash left a 24-page note and a 1.5-hour video.<br><br>He named 9 people. He documented every date. He was methodical even in his last hours. Here is what the note said.
+        </div>
+        <div class="tweet-stats">
+          <div class="tweet-stat"><span>5.1M</span> views</div>
+          <div class="tweet-stat"><span>18K</span> likes</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="https://x.com/san_x_m" target="_blank" class="btn-secondary">Load more from X</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter" class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <div class="eyebrow">The Indian Man — Newsletter</div>
+        <h2>Money. Law. Rights.<br>Every week.</h2>
+        <p>No filler. No sponsored opinions. Just 3 stories every week that affect Indian men — delivered to your inbox before the mainstream media catches up.</p>
+        <ul class="newsletter-bullets">
+          <li>One law story — verdicts, FIRs, rights you must know</li>
+          <li>One finance story — taxes, savings, salary decisions</li>
+          <li>One rights story — data, systemic issues, real cases</li>
+          <li>Exclusive content not published on X</li>
+        </ul>
+      </div>
+      <div class="newsletter-form">
+        <h3>Join the newsletter</h3>
+        <p class="sub-text">Free forever. Unsubscribe any time. No spam.</p>
+        <div class="form-group">
+          <label>Your name</label>
+          <input type="text" placeholder="Rahul Kumar">
+        </div>
+        <div class="form-group">
+          <label>Email address</label>
+          <input type="email" placeholder="rahul@gmail.com">
+        </div>
+        <button class="btn-primary" style="width:100%;text-align:center;margin-top:8px;" onclick="handleSubscribe()">
+          Subscribe — it is free
+        </button>
+        <p class="form-note">Powered by Beehiiv &nbsp;·&nbsp; No spam, ever</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section id="membership">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Membership</h2>
+      <a href="#" class="section-link">All plans &rarr;</a>
+    </div>
+    <p style="color:var(--text2);max-width:560px;font-size:16px;font-weight:300;line-height:1.8;">
+      Support independent journalism. Members get deep-dive articles, legal document templates, private Q&A access, and an ad-free reading experience.
+    </p>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div class="plan-name">Reader</div>
+        <div class="plan-price">Free</div>
+        <div class="plan-period">forever</div>
+        <ul class="plan-features">
+          <li>Weekly newsletter (3 stories)</li>
+          <li>Access to public articles</li>
+          <li>X posts and threads</li>
+          <li class="dim">Deep-dive investigations</li>
+          <li class="dim">Legal document templates</li>
+          <li class="dim">Private Q&A access</li>
+        </ul>
+        <a href="#newsletter" class="btn-secondary" style="width:100%;text-align:center;">Get started free</a>
+      </div>
+      <div class="plan-card featured">
+        <div class="plan-name">Member</div>
+        <div class="plan-price"><sup>₹</sup>199</div>
+        <div class="plan-period">per month · cancel anytime</div>
+        <ul class="plan-features">
+          <li>Everything in Reader</li>
+          <li>Deep-dive investigations</li>
+          <li>Legal document templates</li>
+          <li>Ad-free reading experience</li>
+          <li>Early access to new articles</li>
+          <li class="dim">Private Q&A access</li>
+        </ul>
+        <a href="#" class="btn-primary" style="width:100%;text-align:center;display:block;" onclick="alert('Payment integration coming soon — launching April 2025')">Become a member</a>
+      </div>
+      <div class="plan-card">
+        <div class="plan-name">Supporter</div>
+        <div class="plan-price"><sup>₹</sup>499</div>
+        <div class="plan-period">per month</div>
+        <ul class="plan-features">
+          <li>Everything in Member</li>
+          <li>Private Q&A access (monthly)</li>
+          <li>Name in monthly supporter list</li>
+          <li>Request topics for investigation</li>
+          <li>Direct WhatsApp updates</li>
+          <li>Priority newsletter support</li>
+        </ul>
+        <a href="#" class="btn-secondary" style="width:100%;text-align:center;" onclick="alert('Contact: sann.in@proton.me')">Become a supporter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA / PHOTOS -->
+<section id="media" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Media & Photos</h2>
+      <a href="#" class="section-link">Full gallery &rarr;</a>
+    </div>
+    <div class="photos-grid">
+      <div class="photo-cell">
+        <div class="photo-placeholder">SC</div>
+        <div class="photo-overlay"><span class="photo-overlay-text">Supreme Court — New Delhi</span></div>
+      </div>
+      <div class="photo-cell">
+        <div class="photo-placeholder">HC</div>
+        <div class="photo-overlay"><span class="photo-overlay-text">Karnataka High Court</span></div>
+      </div>
+      <div class="photo-cell">
+        <div class="photo-placeholder">AT</div>
+        <div class="photo-overlay"><span class="photo-overlay-text">Atul Subhash case</span></div>
+      </div>
+      <div class="photo-cell">
+        <div class="photo-placeholder">JB</div>
+        <div class="photo-overlay"><span class="photo-overlay-text">Jayaraj & Bennix</span></div>
+      </div>
+      <div class="photo-cell">
+        <div class="photo-placeholder">₹</div>
+        <div class="photo-overlay"><span class="photo-overlay-text">Finance graphics</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPONSORS -->
+<section class="sponsors-section" style="padding:60px 80px;">
+  <div class="container">
+    <div class="sponsors-eyebrow">Sponsor this space — reach 10,000+ Indian men weekly</div>
+    <div class="sponsor-slots">
+      <div class="sponsor-slot" onclick="alert('Email sann.in@proton.me for sponsorship details')">
+        <div class="sponsor-slot-label">Sponsored slot</div>
+        <div class="sponsor-slot-name">Your brand</div>
+        <div style="font-family:'DM Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:0.1em;margin-top:4px;">AVAILABLE</div>
+      </div>
+      <div class="sponsor-slot" onclick="alert('Email sann.in@proton.me for sponsorship details')">
+        <div class="sponsor-slot-label">Sponsored slot</div>
+        <div class="sponsor-slot-name">Your brand</div>
+        <div style="font-family:'DM Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:0.1em;margin-top:4px;">AVAILABLE</div>
+      </div>
+      <div class="sponsor-slot" onclick="alert('Email sann.in@proton.me for sponsorship details')">
+        <div class="sponsor-slot-label">Sponsored slot</div>
+        <div class="sponsor-slot-name">Your brand</div>
+        <div style="font-family:'DM Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:0.1em;margin-top:4px;">AVAILABLE</div>
+      </div>
+      <div class="sponsor-slot" onclick="alert('Email sann.in@proton.me for sponsorship details')">
+        <div class="sponsor-slot-label">Newsletter sponsor</div>
+        <div class="sponsor-slot-name">Your brand</div>
+        <div style="font-family:'DM Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:0.1em;margin-top:4px;">AVAILABLE</div>
+      </div>
+    </div>
+    <p style="font-family:'DM Mono',monospace;font-size:11px;color:var(--text3);text-align:center;margin-top:24px;letter-spacing:0.08em;">
+      10,000+ engaged Indian men aged 22–45 &nbsp;·&nbsp; Bengaluru, Delhi, Mumbai &nbsp;·&nbsp; Email to partner
+    </p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-strip">
+      <div>
+        <div class="about-avatar">S</div>
+      </div>
+      <div class="about-text">
+        <div class="eyebrow">About the author</div>
+        <h2>Sann — @san_x_m</h2>
+        <p>
+          I run one of India's most-followed accounts on law, finance, and men's rights. Based in Bengaluru. Verified on X. No agenda except the facts.
+        </p>
+        <p>
+          Every story I post is verified before it goes out. Real names. Real cases. Real numbers. The Indian man deserves straight talk — not clickbait, not ideology, not fear-mongering.
+        </p>
+        <p>
+          The Indian Man newsletter and this website are the home for everything that doesn't fit in a single post.
+        </p>
+        <div class="social-links">
+          <a href="https://x.com/san_x_m" target="_blank" class="social-link">X / Twitter</a>
+          <a href="#newsletter" class="social-link">Newsletter</a>
+          <a href="mailto:sann.in@proton.me" class="social-link">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">The <span>Indian</span> Man</div>
+        <p class="footer-tagline">Money. Law. Rights. What every Indian man needs to know. Published from Bengaluru, India.</p>
+        <a href="https://x.com/san_x_m" target="_blank" class="footer-x-handle">@san_x_m on X</a>
+      </div>
+      <div class="footer-col">
+        <h4>Content</h4>
+        <ul>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#tweets">X Posts</a></li>
+          <li><a href="#media">Photos & Media</a></li>
+          <li><a href="#newsletter">Newsletter archive</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Topics</h4>
+        <ul>
+          <li><a href="#articles">Law & Courts</a></li>
+          <li><a href="#articles">Finance</a></li>
+          <li><a href="#articles">Men's Rights</a></li>
+          <li><a href="#articles">Real Stories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Work with me</h4>
+        <ul>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#" onclick="alert('Contact sann.in@proton.me')">Sponsorships</a></li>
+          <li><a href="mailto:sann.in@proton.me">Contact</a></li>
+          <li><a href="#" onclick="alert('Media kit coming soon')">Media Kit</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">© 2025 sann.in &nbsp;·&nbsp; All rights reserved &nbsp;·&nbsp; Bengaluru, India</div>
+      <a href="https://x.com/san_x_m" target="_blank" class="footer-x-handle">@san_x_m</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){
+  const links = document.querySelector('.nav-links');
+  if(links.style.display === 'flex'){
+    links.style.display = 'none';
+  } else {
+    links.style.cssText = 'display:flex;flex-direction:column;position:fixed;top:64px;left:0;right:0;background:var(--off-black);border-bottom:1px solid var(--border);padding:24px;gap:20px;z-index:99;';
+  }
+}
+
+function handleSubscribe(){
+  const email = document.querySelector('input[type="email"]').value;
+  const name = document.querySelector('input[type="text"]').value;
+  if(!email || !email.includes('@')){
+    alert('Please enter a valid email address.');
+    return;
+  }
+  // Replace this URL with your actual Beehiiv embed URL
+  window.open('https://theindianman.beehiiv.com/subscribe?email='+encodeURIComponent(email)+'&name='+encodeURIComponent(name), '_blank');
+}
+
+// Smooth nav highlight
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  const pos = window.scrollY + 80;
+  sections.forEach(s => {
+    const top = s.offsetTop;
+    const bot = top + s.offsetHeight;
+    const link = document.querySelector(`.nav-links a[href="#${s.id}"]`);
+    if(link){
+      if(pos >= top && pos < bot){
+        link.style.color = 'var(--gold)';
+      } else {
+        link.style.color = '';
+      }
+    }
+  });
+});
+</script>
+</body>
+</html>
